@@ -1,16 +1,26 @@
-function Header() {
+import { Link } from 'react-router-dom';
+
+function Header({ page }) {
     return (
         <div className="header">
             <nav>
-                <div className="brand">
+                <Link className="brand" to="/">
                     <div className="logo"></div>
                     <strong>Eventora</strong>
-                </div>
-                <div className="actions">
-                    <a href="#explore">Browse Events</a>
+                </Link>
+                {page == "home" && <div className="actions">
+                    <Link to="/browseEvents">Browse Events</Link>
                     <button>Sign in</button>
                     <button className="primary">Create account</button>
-                </div>
+                </div>}
+
+                {page == "browseEvents" && <div className="eventMenu">
+                    <div className="eventLinks">
+                        <Link to="/browseEvents">Browse Events</Link>
+                        <button>My Registrations</button>
+                    </div>
+                    <button className="signIn">Sign in</button>
+                </div>}
             </nav>
         </div>
     )

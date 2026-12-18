@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 function Home() {
     return (
         <div className="home">
@@ -7,7 +9,7 @@ function Home() {
                     <h1>Find your next event</h1>
                     <p>Browse upcoming events and register for the ones you want to attend.</p>
                     <div className="actions">
-                        <a className="primary" href="#explore">Browse Events</a>
+                        <Link className="primary" to="/browseEvents">Browse Events</Link>
                         <button>Create account</button>
                     </div>
                 </div>
@@ -16,22 +18,22 @@ function Home() {
 
             <div id="explore">
                 <h2>Explore events</h2>
-                <p>See what’s coming up and find something that interests you.</p>
+                <p>See what's coming up and find something that interests you.</p>
                 <div className="categories">
                     <div className="category">
                         <h3>Workshops</h3>
                         <p>Build a skill with hands-on sessions.</p>
-                        <button className="browse">Browse events</button>
+                        <Link className="browse" to="/browseEvents">Browse events</Link>
                     </div>
                     <div className="category">
                         <h3>Talks</h3>
                         <p>Hear from speakers and guest experts.</p>
-                        <button className="browse">Browse events</button>
+                        <Link className="browse" to="/browseEvents">Browse events</Link>
                     </div>
                     <div className="category">
                         <h3>Community events</h3>
                         <p>Meet people with shared interests.</p>
-                        <button className="browse">Browse events</button>
+                        <Link className="browse" to="/browseEvents">Browse events</Link>
                     </div>
                 </div>
             </div>
