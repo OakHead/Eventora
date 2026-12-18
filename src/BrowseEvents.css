@@ -1,0 +1,235 @@
+.eventMenu,
+.eventLinks {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.eventMenu {
+  flex-grow: 1;
+}
+
+.eventLinks {
+  margin: 0 auto;
+}
+
+.eventLinks a,
+.eventLinks button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 7px;
+  color: var(--purple);
+  font: 500 15px/22px var(--sans);
+  text-decoration: none;
+}
+
+.eventLinks a {
+  background: #eeeaf2;
+  font-weight: 700;
+}
+
+.signIn {
+  width: 154px;
+}
+
+.browseEvents {
+  flex-grow: 1;
+  padding: 44px 0 60px;
+}
+
+.browseEvents h1 {
+  font-size: 36px;
+  color: var(--text-h);
+  letter-spacing: -0.8px;
+  margin: 0 0 8px;
+}
+
+.browseEvents h2 {
+  font-size: 16px;
+  color: var(--text);
+  letter-spacing: 0;
+  margin: 28px 0 18px;
+}
+.searchBar {
+  display: flex;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.searchBar input,
+.searchBar select {
+  flex: 1 1 0;
+  font: 15px/22px var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  padding: 10px 12px;
+  border: 1px solid #c9c5cf;
+  border-radius: 7px;
+  box-sizing: border-box;
+
+  &:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 2px;
+  }
+}
+
+.searchBar input {
+  flex: 2.3 1 0;
+}
+
+.searchButton {
+  width: 125px;
+  background: #d4384c;
+  border-color: #d4384c;
+  color: var(--bg);
+
+  &:hover {
+    background: #bd3345;
+    border-color: #bd3345;
+  }
+}
+
+.eventList {
+  display: flex;
+  gap: 20px;
+}
+
+.eventCard {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+}
+
+.workshop,
+.showcase,
+.talk {
+  padding: 30px 20px;
+  border-radius: 10px 10px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.workshop {
+  background: var(--purple);
+  color: var(--bg);
+}
+
+.showcase {
+  background: #ebe4da;
+  color: var(--text-h);
+}
+
+.talk {
+  background: #fbe1e6;
+  color: #962838;
+}
+
+.eventInfo {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 26px 20px 18px;
+  font-size: 15px;
+}
+
+.eventInfo h3 {
+  flex-grow: 1;
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+
+.eventInfo p {
+  margin-top: 6px;
+}
+
+.eventInfo .spotsLeft,
+.eventInfo .open,
+.eventInfo .full {
+  padding: 2px 12px;
+  margin: 17px auto 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 16px;
+  background: #eeeaf2;
+  color: var(--purple);
+}
+
+.eventInfo .full {
+  background: #fbe1e6;
+  color: #962838;
+}
+
+.eventInfo button {
+  margin: 17px auto 0 0;
+  padding: 9px 24px;
+  border-color: #c9c5cf;
+
+  &:hover {
+    border-color: var(--purple);
+  }
+}
+
+@media (max-width: 900px) {
+  .eventList {
+    flex-direction: column;
+  }
+
+  .searchBar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .searchBar input {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 680px) {
+  .eventMenu {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .eventLinks {
+    flex-grow: 1;
+    gap: 6px;
+  }
+
+  .eventLinks a,
+  .eventLinks button,
+  .eventMenu .signIn {
+    flex-grow: 1;
+    text-align: center;
+    font-size: 14px;
+    padding: 9px 4px;
+    width: auto;
+  }
+
+  .browseEvents {
+    padding: 26px 0 36px;
+  }
+
+  .browseEvents h1 {
+    font-size: 30px;
+  }
+
+  .searchBar select {
+    height: 44px;
+  }
+
+  .searchButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  .eventLinks a,
+  .eventLinks button,
+  .eventMenu .signIn {
+    font-size: 13px;
+    padding: 9px 2px;
+  }
+}
