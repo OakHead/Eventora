@@ -8,6 +8,14 @@ function Header({ page }) {
                     <div className="logo"></div>
                     <strong>Eventora</strong>
                 </Link>
+                {page == "eventDetails" && <div className="eventMenu">
+                    <div className="eventLinks">
+                        <Link to="/browseEvents">Browse Events</Link>
+                        <button>My Registrations</button>
+                    </div>
+                    <button className="signOut">Sign out</button>
+                </div>}
+
                 {page == "home" && <div className="actions">
                     <Link to="/browseEvents">Browse Events</Link>
                     <button>Sign in</button>
