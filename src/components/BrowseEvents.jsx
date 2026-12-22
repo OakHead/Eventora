@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import '../BrowseEvents.css';
 
 function BrowseEvents() {
@@ -29,7 +30,7 @@ function BrowseEvents() {
                         <p>Sat 19 Dec · 10:00 AM</p>
                         <p>Main Campus, Lab 2</p>
                         <p className="spotsLeft">12 spots left</p>
-                        <button>View details</button>
+                        <Link className="viewDetails" to="/eventDetails/workshop">View details</Link>
                     </div>
                 </div>
 
@@ -40,7 +41,7 @@ function BrowseEvents() {
                         <p>Mon 21 Dec · 1:00 PM</p>
                         <p>Innovation Hall</p>
                         <p className="open">Open</p>
-                        <button>View details</button>
+                        <Link className="viewDetails" to="/eventDetails/showcase">View details</Link>
                     </div>
                 </div>
 
@@ -51,7 +52,7 @@ function BrowseEvents() {
                         <p>Tue 22 Dec · 4:00 PM</p>
                         <p>Auditorium B</p>
                         <p className="full">Full</p>
-                        <button>View details</button>
+                        <Link className="viewDetails" to="/eventDetails/talk">View details</Link>
                     </div>
                 </div>
             </div>

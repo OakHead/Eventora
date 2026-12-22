@@ -1,5 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
+import EventDetails from './components/EventDetails';
 import Home from './components/Home';
 import BrowseEvents from './components/BrowseEvents';
 import SignIn from './components/SignIn';
@@ -17,6 +18,13 @@ function App() {
                     <>
                         <Header page="home" />
                         <Home />
+                        <Footer />
+                    </>
+                } />
+                <Route path="/eventDetails/:eventName" element={
+                    <>
+                        <Header page="eventDetails" />
+                        <EventDetails />
                         <Footer />
                     </>
                 } />

@@ -1,6 +1,7 @@
 nav,
 .home,
 .browseEvents,
+.eventDetails,
 footer {
   width: 91%;
   max-width: 1126px;
@@ -40,6 +41,7 @@ nav {
   border-radius: 10px;
   background: url('./assets/eventora.png') 51.5% 37% / 145px auto no-repeat;
 }
+.viewDetails,
 button,
 .actions a,
 .signIn {
