@@ -1,0 +1,159 @@
+/* Keep the account card between the navigation and footer. */
+.accountPage {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background: #f5f4f7;
+}
+
+.accountPage .header {
+  border-bottom: none;
+  margin-bottom: 28px;
+}
+
+.accountPage footer {
+  margin-top: 44px;
+  border-color: #d3d0d8;
+}
+
+.accountCard {
+  width: 91%;
+  max-width: 582px;
+  min-height: 494px;
+  box-sizing: border-box;
+  margin: auto;
+  padding: 38px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+}
+
+.signInCard {
+  min-height: auto;
+}
+
+.accountCard h1 {
+  color: var(--text-h);
+  font-size: 34px;
+  letter-spacing: -0.8px;
+  margin: 0 0 10px;
+}
+
+.accountCard form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.accountCard label {
+  color: var(--text-h);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.accountCard input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 5px;
+  padding: 10px 12px;
+  font: 15px/22px var(--sans);
+  color: var(--text-h);
+  border: 1px solid #c9c5cf;
+  border-radius: 7px;
+
+  &:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 2px;
+  }
+}
+
+.accountCard form .primary {
+  margin-top: 6px;
+}
+
+.signOutNote {
+  margin-top: 34px;
+}
+
+.accountCard .actions {
+  margin-top: 56px;
+}
+
+.accountCard .actions .primary {
+  margin-left: auto;
+  width: 128px;
+}
+
+.registerPage .header {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 36px;
+}
+
+.registerPage footer {
+  margin-top: 24px;
+}
+
+.registerPage .accountCard {
+  min-height: 574px;
+  padding-top: 26px;
+}
+
+.registerPage form {
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.registerPage input {
+  margin-top: 2px;
+  padding: 9px 12px;
+}
+
+.accountLink {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.accountLink a {
+  color: var(--purple);
+  font-weight: 700;
+
+  &:hover {
+    color: #bd3345;
+  }
+}
+
+@media (max-width: 680px) {
+  .accountPage .header,
+  .accountPage footer {
+    margin: 0 auto;
+  }
+
+  .accountPage .header {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  .accountPage footer {
+    margin-top: 24px;
+    font-size: 11px;
+  }
+
+  .accountPage .accountCard {
+    min-height: auto;
+    padding: 26px 20px;
+  }
+
+  .accountCard h1 {
+    font-size: 29px;
+  }
+
+  .accountCard .actions {
+    margin-top: 30px;
+  }
+
+  .accountCard .actions .primary {
+    width: auto;
+  }
+}

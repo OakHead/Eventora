@@ -1,8 +1,7 @@
-function Footer({ pageName }) {
+function Footer() {
     return (
         <footer>
             <p>All Rights Reserved</p>
-            {pageName && <p className="pageName">{pageName}</p>}
         </footer>
     )
 }

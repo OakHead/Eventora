@@ -10,7 +10,7 @@ function Home() {
                     <p>Browse upcoming events and register for the ones you want to attend.</p>
                     <div className="actions">
                         <Link className="primary" to="/browseEvents">Browse Events</Link>
-                        <button>Create account</button>
+                        <Link className="createAccount" to="/registerAccount">Create account</Link>
                     </div>
                 </div>
                 <div className="tickets"></div>

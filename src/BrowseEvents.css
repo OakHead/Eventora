@@ -29,6 +29,7 @@
 }
 
 .signIn {
+  box-sizing: border-box;
   width: 154px;
 }
 

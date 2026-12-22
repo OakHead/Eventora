@@ -10,8 +10,8 @@ function Header({ page }) {
                 </Link>
                 {page == "home" && <div className="actions">
                     <Link to="/browseEvents">Browse Events</Link>
-                    <button>Sign in</button>
-                    <button className="primary">Create account</button>
+                    <Link to="/signIn">Sign in</Link>
+                    <Link className="primary" to="/registerAccount">Create account</Link>
                 </div>}
 
                 {page == "browseEvents" && <div className="eventMenu">
@@ -19,7 +19,22 @@ function Header({ page }) {
                         <Link to="/browseEvents">Browse Events</Link>
                         <button>My Registrations</button>
                     </div>
-                    <button className="signIn">Sign in</button>
+                    <Link className="signIn" to="/signIn">Sign in</Link>
+                </div>}
+
+                {page == "signIn" && <div className="actions">
+                    <Link to="/registerAccount">Create account</Link>
+                    <Link to="/browseEvents">Browse Events</Link>
+                </div>}
+
+                {page == "signOut" && <div className="actions">
+                    <Link to="/browseEvents">Browse Events</Link>
+                </div>}
+
+                {page == "registerAccount" && <div className="actions">
+                    <Link to="/">Home</Link>
+                    <Link to="/browseEvents">Browse Events</Link>
+                    <Link to="/signIn">Sign in</Link>
                 </div>}
             </nav>
         </div>
