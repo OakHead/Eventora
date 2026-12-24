@@ -30,6 +30,14 @@ function Header({ page }) {
                     <Link className="signIn" to="/signIn">Sign in</Link>
                 </div>}
 
+                {page == "myRegistrations" && <div className="eventMenu">
+                    <div className="eventLinks">
+                        <button>Browse Events</button>
+                        <Link to="/myRegistrations">My Registrations</Link>
+                    </div>
+                    <button className="signOut">Sign out</button>
+                </div>}
+
                 {page == "signIn" && <div className="actions">
                     <Link to="/registerAccount">Create account</Link>
                     <Link to="/browseEvents">Browse Events</Link>
