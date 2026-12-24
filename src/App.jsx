@@ -3,6 +3,7 @@ import Header from './components/Header';
 import EventDetails from './components/EventDetails';
 import Home from './components/Home';
 import BrowseEvents from './components/BrowseEvents';
+import MyRegistrations from './components/MyRegistrations';
 import SignIn from './components/SignIn';
 import RegisterAccount from './components/RegisterAccount';
 import SignOut from './components/SignOut';
@@ -32,6 +33,13 @@ function App() {
                     <>
                         <Header page="browseEvents" />
                         <BrowseEvents />
+                        <Footer />
+                    </>
+                } />
+                <Route path="/myRegistrations" element={
+                    <>
+                        <Header page="myRegistrations" />
+                        <MyRegistrations />
                         <Footer />
                     </>
                 } />

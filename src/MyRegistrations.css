@@ -1,0 +1,136 @@
+.myRegistrations {
+  width: 91%;
+  max-width: 1126px;
+  margin: 0 auto;
+  flex-grow: 1;
+  padding: 44px 0 60px;
+}
+
+.myRegistrations h1 {
+  font-size: 36px;
+  color: var(--text-h);
+  letter-spacing: -0.8px;
+  margin: 0 0 8px;
+}
+
+.registrationMessage {
+  margin: 24px 0 32px;
+  padding: 15px 18px;
+  border-radius: 7px;
+  background: #eeeaf2;
+  color: var(--purple);
+  font-weight: 600;
+}
+
+.myRegistrations table {
+  width: 100%;
+  margin-bottom: 30px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.myRegistrations thead {
+  background: #f5f4f7;
+  color: var(--purple);
+  font-size: 14px;
+}
+
+.myRegistrations th {
+  padding: 10px 14px;
+}
+
+.myRegistrations .eventColumn {
+  width: 34%;
+}
+
+.myRegistrations td {
+  padding: 13px 14px;
+  border-top: 1px solid var(--border);
+}
+
+.myRegistrations strong {
+  color: var(--text-h);
+}
+
+.myRegistrations .confirmed,
+.myRegistrations .cancelled {
+  display: inline-flex;
+  padding: 2px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  color: var(--purple);
+  background: #eeeaf2;
+}
+
+.myRegistrations .cancelled {
+  color: #962838;
+  background: #fbe1e6;
+}
+
+.cancelRegistration {
+  padding: 0;
+  border: none;
+  color: #bd3345;
+
+  &:hover {
+    color: var(--purple);
+  }
+}
+
+@media (max-width: 1080px) {
+  .myRegistrations .eventColumn {
+    width: auto;
+  }
+}
+
+@media (max-width: 960px) {
+  .myRegistrations thead,
+  .myRegistrations .noAction {
+    display: none;
+  }
+
+  .myRegistrations table,
+  .myRegistrations tbody,
+  .myRegistrations tr {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .myRegistrations table {
+    border: none;
+    margin-bottom: 22px;
+  }
+
+  .myRegistrations tbody {
+    gap: 16px;
+  }
+
+  .myRegistrations tr {
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    gap: 8px;
+  }
+
+  .myRegistrations td {
+    border: none;
+    padding: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .myRegistrations {
+    padding: 26px 0 36px;
+  }
+
+  .myRegistrations h1 {
+    font-size: 30px;
+  }
+
+  .registrationMessage {
+    margin: 20px 0;
+    padding: 14px 16px;
+  }
+}
